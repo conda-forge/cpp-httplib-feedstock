@@ -1,5 +1,5 @@
 context:
-  version: "0.69.0"
+  version: "0.71.0"
 
 package:
   name: cpp-httplib
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/yhirose/cpp-httplib/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b3c60c5bc4c86dfa5b84281229d31c5ac975bc1b99707104fa912f9982e342f1
+  sha256: b66e15b68cd154e44192fcf76299d5b13c88a820361b14b48da75702f43a6bd0
 
 build:
   number: 0
